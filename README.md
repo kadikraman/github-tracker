@@ -6,7 +6,10 @@ A macOS menu-bar app and dashboard for the GitHub pull requests, reviews, mentio
 
 Get the signed, notarized app from the [latest release](https://github.com/kadikraman/github-tracker/releases/latest). The app checks for updates itself through [Sparkle](https://sparkle-project.org) and installs new releases from GitHub Releases. Settings has a **Check for updates** button.
 
-<img width="1178" height="798" alt="Screenshot 2026-07-23 at 13 42 01" src="https://github.com/user-attachments/assets/389e6062-ab7f-4b60-a046-f132691840e8" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.webp" />
+  <img src="docs/screenshot-light.webp" width="1000" alt="GitHub Tracker's main window, with sample pull requests and issues in each section" />
+</picture>
 
 ## Features
 
