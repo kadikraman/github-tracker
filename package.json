@@ -2,6 +2,7 @@
   "name": "githubtracker",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "main": "index.ts",
   "scripts": {
     "start": "spark dev",
